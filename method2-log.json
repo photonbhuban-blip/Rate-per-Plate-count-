@@ -1,6 +1,40 @@
 {
  "entries": [
   {
+   "date": "2026-12-01",
+   "sales": 254250,
+   "gas": 6600,
+   "electricity": 800,
+   "staffCafeteria": 4200,
+   "openingStock": 0,
+   "closingStock": 0,
+   "totalPurchases": 52090,
+   "stockConsumption": 52090,
+   "grossFC": 20.487708947885938,
+   "netFC": 15.925270403146511,
+   "grossAmt": 52090,
+   "netAmt": 40490,
+   "disposables": 500,
+   "purchase_vegetables": 7500,
+   "purchase_chicken": 4500,
+   "purchase_meat": 2000,
+   "purchase_eggs": 1000,
+   "purchase_guestrice": 290,
+   "purchase_staffrice": 2400,
+   "purchase_basmatirice": 2500,
+   "purchase_oil": 6000,
+   "purchase_cashewnut": 2400,
+   "purchase_cardamom": 500,
+   "purchase_pistachio": 500,
+   "purchase_paneer": 1500,
+   "purchase_curd": 10000,
+   "purchase_ghee": 5000,
+   "purchase_butter": 3000,
+   "purchase_othergrocery": 3000,
+   "id": "DCS-20261201",
+   "_ts": 1798729903998
+  },
+  {
    "date": "2026-12-28",
    "sales": 280000,
    "gas": 15000,
@@ -126,5 +160,5 @@
   }
  ],
  "deleted": {},
- "updated": "2026-12-31T09:44:31.447Z"
+ "updated": "2026-12-31T15:11:46.574Z"
 }
