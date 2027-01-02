@@ -191,6 +191,78 @@
    "purchase_ghee": 2500,
    "purchase_butter": 1000,
    "_ts": 1798705431870
+  },
+  {
+   "date": "2027-01-02",
+   "sales": 775000,
+   "gas": 33060,
+   "electricity": 1500,
+   "staffCafeteria": 4500,
+   "openingStock": 522000,
+   "closingStock": 460000,
+   "totalPurchases": 169835,
+   "stockConsumption": 231835,
+   "grossFC": 29.914193548387097,
+   "netFC": 24.874193548387098,
+   "grossAmt": 231835,
+   "netAmt": 192775,
+   "alacarte": 15000,
+   "pax_b": 200,
+   "pax_l": 600,
+   "pax_h": 600,
+   "pax_d": 200,
+   "rr_b": 350,
+   "rr_l": 850,
+   "rr_h": 50,
+   "rr_d": 750,
+   "disposables": 5000,
+   "catStock": {
+    "perishables": {
+     "open": 10000,
+     "purchases": 111035,
+     "close": 3000,
+     "consumption": 118035
+    },
+    "provisions": {
+     "open": 500000,
+     "purchases": 31300,
+     "close": 450000,
+     "consumption": 81300
+    },
+    "dairy": {
+     "open": 2000,
+     "purchases": 17500,
+     "close": 2000,
+     "consumption": 17500
+    },
+    "othergrocery": {
+     "open": 10000,
+     "purchases": 10000,
+     "close": 5000,
+     "consumption": 15000
+    }
+   },
+   "purchase_vegetables": 35,
+   "purchase_chicken": 36000,
+   "purchase_meat": 30000,
+   "purchase_eggs": 5000,
+   "purchase_basafish": 20000,
+   "purchase_rohufish": 10000,
+   "purchase_prawn": 10000,
+   "purchase_guestrice": 8600,
+   "purchase_staffrice": 2100,
+   "purchase_basmatirice": 8000,
+   "purchase_oil": 6000,
+   "purchase_cashewnut": 5000,
+   "purchase_cardamom": 1000,
+   "purchase_pistachio": 600,
+   "purchase_paneer": 3500,
+   "purchase_curd": 6000,
+   "purchase_ghee": 4000,
+   "purchase_butter": 4000,
+   "purchase_othergrocery": 10000,
+   "id": "DCS-20270102",
+   "_ts": 1798902778769
   }
  ],
  "deleted": {},
@@ -203,5 +275,5 @@
   },
   "ts": 1798873097981
  },
- "updated": "2027-01-02T06:58:20.173Z"
+ "updated": "2027-01-02T15:13:01.004Z"
 }
